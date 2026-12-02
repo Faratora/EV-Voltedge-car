@@ -1,0 +1,16 @@
+# OS / editor
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# Logs
+*.log
+npm-debug.log*
+
+# Node (если появится сборка)
+node_modules/
+dist/
+
+# Env
+.env
+.env.*
