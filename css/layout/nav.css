@@ -41,16 +41,14 @@
 	width: 52px;
 	height: 52px;
 	border-radius: 10px;
-	background: var(--secondary-color);
+	background: transparent;
 	color: var(--primary-color);
 
-	transition: background-color 0.2s ease-in, transform 0.2s ease-in;
+	transition: transform 0.2s ease-in;
 }
 
 .nav__mobile-btn:hover,
 .nav__mobile-btn:focus {
-	background: var(--primary-color);
-	color: var(--secondary-color);
 	transform: translateY(-1px);
 }
 
