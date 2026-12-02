@@ -8,6 +8,13 @@
 	padding-bottom: clamp(2rem, -0.182rem + 10.91vw, 8rem);
 }
 
+/* Тег центрируется независимо от выровненного по левому краю заголовка */
+.story__header .tag {
+	display: block;
+	width: fit-content;
+	margin-inline: auto;
+}
+
 .story__header-title-wrapper {
 	padding-top: 36px;
 
