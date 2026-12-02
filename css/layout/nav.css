@@ -93,8 +93,7 @@
 
 		padding: 12px;
 		border-radius: 10px;
-		backdrop-filter: blur(23px);
-		background: var(--white-transparent-1);
+		background: var(--background-color-1);
 	}
 
 	.nav--open .nav__list {
