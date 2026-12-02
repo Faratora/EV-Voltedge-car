@@ -9,13 +9,16 @@
 }
 
 .book__form-wrapper {
-	width: 505px;
+	max-width: 505px;
+	width: 100%;
 	flex-grow: 1;
-	flex-shrink: 0;
+	flex-shrink: 1;
+	min-width: 0;
 }
 
 .book__img-wrapper {
 	flex-grow: 0;
+	min-width: 0;
 }
 
 .book__img {
