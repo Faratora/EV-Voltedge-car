@@ -37,11 +37,31 @@
 .nav__mobile-btn {
 	display: grid;
 	place-items: center;
+
+	width: 52px;
+	height: 52px;
+	border-radius: 10px;
+	background: var(--secondary-color);
+	color: var(--primary-color);
+
+	transition: background-color 0.2s ease-in, transform 0.2s ease-in;
+}
+
+.nav__mobile-btn:hover,
+.nav__mobile-btn:focus {
+	background: var(--primary-color);
+	color: var(--secondary-color);
+	transform: translateY(-1px);
+}
+
+.nav__mobile-btn:focus {
+	outline: 2px solid rgb(0, 95, 204);
+	outline-offset: 2px;
 }
 
 .nav__mobile-icon {
-	width: 40px;
-	height: 40px;
+	width: 32px;
+	height: 32px;
 }
 
 @media (max-width: 998px) {
