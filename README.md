@@ -31,4 +31,4 @@ img/              # используемые изображения
 ```
 
 ## Деплой
-(https://faratora.github.io/EV-Voltedge-car/)
+https://faratora.github.io/EV-Voltedge-car/
