@@ -24,6 +24,21 @@
 	padding: 8px 12px;
 	font-size: 18px;
 	color: var(--primary-color);
+	transition: color 0.2s ease-in;
+}
+
+.nav__link:hover,
+.nav__link:focus {
+	color: var(--subtext-color);
+	text-decoration: underline;
+}
+
+.nav__link--active,
+.nav__link--active:hover,
+.nav__link--active:focus {
+	color: var(--primary-color);
+	text-decoration: none;
+	cursor: default;
 }
 
 .nav__btn {
