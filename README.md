@@ -31,4 +31,4 @@ img/              # используемые изображения
 ```
 
 ## Деплой
-GitHub Pages через `.github/workflows/deploy.yml`.
+(https://faratora.github.io/EV-Voltedge-car/)
