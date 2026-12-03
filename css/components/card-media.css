@@ -8,6 +8,14 @@
 	position: relative;
 }
 
+.card-media__video {
+	display: block;
+	width: 100%;
+	height: auto;
+	aspect-ratio: 467 / 321;
+	object-fit: cover;
+}
+
 .card-media__video-button {
 	position: absolute;
 	left: 50%;

@@ -2,6 +2,7 @@ document.addEventListener('DOMContentLoaded', () => {
 	initSwiper();
 	initMobileNav();
 	initForm();
+	initVideo();
 });
 
 function initSwiper() {
@@ -76,5 +77,24 @@ function initForm() {
 
 		status.textContent = 'Thanks! Your reservation request has been received.';
 		form.reset();
+	});
+}
+
+function initVideo() {
+	const video = document.querySelector('.card-media__video');
+	const btn = document.querySelector('.card-media__video-button');
+
+	if (!video || !btn) return;
+
+	btn.addEventListener('click', () => {
+		video.controls = true;
+		video.play();
+		btn.classList.add('none');
+	});
+
+	video.addEventListener('ended', () => {
+		video.controls = false;
+		video.currentTime = 0;
+		btn.classList.remove('none');
 	});
 }
